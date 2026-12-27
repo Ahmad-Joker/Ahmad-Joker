@@ -29,7 +29,17 @@
 - **Full-stack experiences** with Next.js, React, Node.js, relational data, and production deployment.
 - **Machine-learning workflows** spanning EDA, preprocessing, feature engineering, model comparison, and evaluation.
 
-## Featured work
+## Flagship projects (with evidence you can check)
+
+| Project | What it shows | Check it |
+|---|---|---|
+| **[SolutionForge](https://github.com/Ahmad-Joker/solutionforge)**: multi-tenant platform for AI workflows with permission checks, human approval, evaluation gates and tracing | FastAPI · PostgreSQL/pgvector · Next.js · OpenTelemetry. ~750 tests in CI on PostgreSQL; a PostgreSQL-only search bug caught by benchmark (keyword recall@5 **0.583 → 1.000**, re-run 2026-12-27) | [Live demo](https://solutionforge-web-ap6j.onrender.com) (free tier, ~1 min cold start) · [evidence](https://github.com/Ahmad-Joker/solutionforge/blob/main/PROJECT_EVIDENCE.md) · [retrieval benchmark](https://github.com/Ahmad-Joker/solutionforge/blob/main/docs/RETRIEVAL.md) |
+| **[Outbox Reliability Lab](https://github.com/Ahmad-Joker/outbox-reliability-lab)**: transactional outbox + idempotent consumer, with fault injection | Python · SQLite · FastAPI · Docker. Found and fixed a lease-fencing bug; real process-kill test; **8.5× worker throughput** after profiling (lab measurement) | [Quick start + walkthrough](https://github.com/Ahmad-Joker/outbox-reliability-lab#fault-injection-walkthrough) · [evidence](https://github.com/Ahmad-Joker/outbox-reliability-lab/blob/main/PROJECT_EVIDENCE.md) · [benchmarks](https://github.com/Ahmad-Joker/outbox-reliability-lab/blob/main/docs/BENCHMARKS.md) |
+| **[IntegrationRescue](https://github.com/Ahmad-Joker/integrationrescue-ai)**: AI agent that diagnoses a simulated billing-integration failure, tests a repair, waits for human approval and independently verifies the outcome | Python · FastAPI · Gemini/Claude · sandboxed tests. 0 false success claims and 0 duplicate charges across 72 recorded runs; all services simulated | [README](https://github.com/Ahmad-Joker/integrationrescue-ai#readme) · [technical evidence](https://github.com/Ahmad-Joker/integrationrescue-ai/blob/main/competition/TECHNICAL_EVIDENCE.md) · [limitations](https://github.com/Ahmad-Joker/integrationrescue-ai/blob/main/docs/LIMITATIONS.md) |
+
+All numbers are lab measurements or recorded evaluation runs. None of these projects has production users.
+
+## More work
 
 <p align="center">
   <a href="https://github.com/Ahmad-Joker/relayline-social-studio"><img src="project-relayline.svg" width="49%" alt="Relayline Social Studio project card" /></a>
@@ -50,7 +60,7 @@
 - **[Relayline Social Studio](https://github.com/Ahmad-Joker/relayline-social-studio)** - Durable multi-platform campaign publishing with FastAPI, PostgreSQL, React, background workers, secure webhooks, and 23 passing tests.
 - **[HireReady CV](https://github.com/Ahmad-Joker/hireready-cv-final)** - Live AI-assisted ATS analysis for Egypt and UK applicants using Next.js, Gemini, Supabase, and deterministic scoring. [Open the product](https://hireready-cv-final.vercel.app).
 - **[Task API](https://github.com/Ahmad-Joker/task-api)** - FastAPI and PostgreSQL CRUD, Supabase authentication, Docker, and structured LLM support-ticket triage backed by 37 focused tests.
-- **[FlyRank Widget Platform](https://github.com/Ahmad-Joker/flyrank-capstone-widget-platform)** - Multi-tenant lead capture with validation, rate limiting, idempotency, analytics, Docker, and 18 passing tests.
+- **[FlyRank Widget Platform](https://github.com/Ahmad-Joker/flyrank-capstone-widget-platform)** - Capstone: multi-tenant lead capture with validation, rate limiting, idempotency and analytics; 34 tests including 9 against real PostgreSQL, CI and a Docker smoke test.
 - **[DataPilot](https://github.com/AhmedMohamedAbdelHamid/DataPilot-Project)** - Team-built CSV analysis and decision-support studio. I contributed as Knowledge, Tools and Quality Engineer across deterministic profiling, AI guardrails, QA, integration, and documentation. [Open the product](https://data-pilot-project.vercel.app).
 
 ## Experience
